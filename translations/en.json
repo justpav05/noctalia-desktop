@@ -1,0 +1,134 @@
+{
+  "lang_code": "en",
+  "shortcut": {
+    "label": "Desktop"
+  },
+  "notify": {
+    "fatal_title": "Desktop cannot start",
+    "crash_loop": "The desktop companion keeps crashing. Check the Noctalia log, then run: noctalia msg plugin whyoolw/desktop:service all restart",
+    "fatal": {
+      "missing-python": "python3 is not installed.",
+      "missing-gtk": "GTK 4 Python bindings are missing. Install python-gobject and gtk4. {detail}",
+      "missing-layer-shell": "gtk4-layer-shell is missing. Install it with: sudo pacman -S gtk4-layer-shell",
+      "unsupported": "The compositor does not support the layer-shell protocol."
+    },
+    "no_terminal": "No terminal found. Set $TERMINAL or install one (ghostty, kitty, foot, ...)."
+  },
+  "settings": {
+    "desktop_dir": {
+      "label": "Desktop folder",
+      "description": "Folder shown on the desktop. Empty uses XDG_DESKTOP_DIR (~/Desktop)."
+    },
+    "extra_paths": {
+      "label": "Also show",
+      "description": "Extra folders (their contents) and single files shown on the desktop. One path per entry: absolute, ~/, or with variables such as $XDG_DOCUMENTS_DIR."
+    },
+    "monitor": {
+      "label": "Monitor",
+      "description": "Connector name such as DP-1. Empty uses the first monitor."
+    },
+    "icon_size": {
+      "label": "Icon size"
+    },
+    "cell_width": {
+      "label": "Grid cell width",
+      "description": "0 picks a width from the icon size."
+    },
+    "cell_height": {
+      "label": "Grid cell height",
+      "description": "0 picks a height from the icon size and label lines."
+    },
+    "margin": {
+      "label": "Grid margin"
+    },
+    "label_lines": {
+      "label": "Label lines"
+    },
+    "label_style": {
+      "label": "Label style",
+      "options": {
+        "shadow": "Text with shadow",
+        "chip": "Chip"
+      }
+    },
+    "open_with": {
+      "label": "Open items with",
+      "options": {
+        "double": "Double click",
+        "single": "Single click"
+      }
+    },
+    "show_hidden": {
+      "label": "Show hidden files"
+    },
+    "thumbnails": {
+      "label": "Thumbnails",
+      "description": "Preview images, plus thumbnails of videos and documents that a file manager has already cached."
+    },
+    "layer": {
+      "label": "Layer",
+      "description": "Bottom stays above every wallpaper; Background lets Noctalia desktop widgets stay clickable.",
+      "options": {
+        "bottom": "Bottom",
+        "background": "Background"
+      }
+    },
+    "renderer": {
+      "label": "Rendering",
+      "description": "CPU uses the least memory and suits a grid of icons. GPU loads the graphics driver into the desktop process. Changing it restarts the desktop.",
+      "options": {
+        "cpu": "CPU",
+        "gl": "GPU",
+        "vulkan": "GPU (Vulkan)"
+      }
+    }
+  },
+  "companion": {
+    "open": "Open",
+    "open_with": "Open With",
+    "other_app": "Other Application…",
+    "launch": "Launch",
+    "cut": "Cut",
+    "copy": "Copy",
+    "paste": "Paste",
+    "rename": "Rename…",
+    "trash": "Move to Trash",
+    "copy_path": "Copy Path",
+    "properties": "Properties",
+    "open_terminal": "Open Terminal Here",
+    "open_file_manager": "Open in File Manager",
+    "new_folder": "New Folder",
+    "new_document": "New Document",
+    "empty_file": "Empty File",
+    "new_folder_name": "New Folder",
+    "new_file_name": "New File",
+    "select_all": "Select All",
+    "sort_by": "Arrange By",
+    "sort_name": "Name",
+    "sort_type": "Type",
+    "sort_size": "Size",
+    "sort_modified": "Modified",
+    "refresh": "Refresh",
+    "wallpaper": "Change Wallpaper…",
+    "settings": "Desktop Settings…",
+    "items_selected": "{n} items",
+    "prop_name": "Name",
+    "prop_type": "Type",
+    "prop_size": "Size",
+    "prop_contents": "Contents",
+    "prop_location": "Location",
+    "prop_modified": "Modified",
+    "prop_target": "Link target",
+    "prop_items": "{n} items, {size}",
+    "prop_counting": "Counting…",
+    "close": "Close",
+    "rename_failed": "Cannot rename",
+    "op_failed": "File operation failed",
+    "launch_failed": "Cannot open",
+    "chooser_title": "Open “{name}” With",
+    "pin": "Pin",
+    "pin_cell": "In Place",
+    "pin_order": "In Sort Order",
+    "unpin": "Unpin"
+  }
+}

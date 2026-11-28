@@ -1,0 +1,150 @@
+# Desktop - classic desktop icons for Noctalia.
+#
+# The plugin API cannot draw a full-screen surface below windows with drag and
+# drop, a rubber band, or pointer-anchored context menus, so the desktop itself
+# is a small GTK4 + gtk4-layer-shell companion (companion/) on the bottom
+# layer-shell layer. The Luau side owns its lifecycle and configuration:
+#
+# service  -> starts and restarts the companion, writes config.json (settings,
+#             theme palette, visibility) into the plugin data dir, and runs the
+#             companion's terminal and wallpaper requests through the host API
+# shortcut -> control-center tile that shows or hides the desktop icons
+
+id = "justpav/desktop"
+name = "Desktop"
+version = "0.2.1"
+plugin_api = 31
+author = "whyoolw"
+license = "MIT"
+dependencies = ["python-gobject", "gtk4", "gtk4-layer-shell"]
+tags = ["desktop", "utility"]
+icon = "device-desktop"
+description = "Desktop icons from ~/Desktop on a grid, with drag and drop, rubber-band selection, and right-click menus."
+
+[[setting]]
+key = "desktop_dir"
+type = "folder"
+label_key = "settings.desktop_dir.label"
+description_key = "settings.desktop_dir.description"
+default = ""
+
+[[setting]]
+key = "extra_paths"
+type = "string_list"
+label_key = "settings.extra_paths.label"
+description_key = "settings.extra_paths.description"
+default = []
+
+[[setting]]
+key = "monitor"
+type = "string"
+label_key = "settings.monitor.label"
+description_key = "settings.monitor.description"
+default = ""
+
+[[setting]]
+key = "icon_size"
+type = "int"
+label_key = "settings.icon_size.label"
+default = 56
+min = 24
+max = 160
+
+[[setting]]
+key = "cell_width"
+type = "int"
+label_key = "settings.cell_width.label"
+description_key = "settings.cell_width.description"
+default = 0
+min = 0
+max = 400
+
+[[setting]]
+key = "cell_height"
+type = "int"
+label_key = "settings.cell_height.label"
+description_key = "settings.cell_height.description"
+default = 0
+min = 0
+max = 400
+
+[[setting]]
+key = "margin"
+type = "int"
+label_key = "settings.margin.label"
+default = 16
+min = 0
+max = 200
+
+[[setting]]
+key = "label_lines"
+type = "int"
+label_key = "settings.label_lines.label"
+default = 2
+min = 1
+max = 5
+
+[[setting]]
+key = "label_style"
+type = "select"
+label_key = "settings.label_style.label"
+default = "shadow"
+options = [
+  { value = "shadow", label_key = "settings.label_style.options.shadow" },
+  { value = "chip", label_key = "settings.label_style.options.chip" },
+]
+
+[[setting]]
+key = "open_with"
+type = "select"
+label_key = "settings.open_with.label"
+default = "double"
+options = [
+  { value = "double", label_key = "settings.open_with.options.double" },
+  { value = "single", label_key = "settings.open_with.options.single" },
+]
+
+[[setting]]
+key = "show_hidden"
+type = "bool"
+label_key = "settings.show_hidden.label"
+default = false
+
+[[setting]]
+key = "thumbnails"
+type = "bool"
+label_key = "settings.thumbnails.label"
+description_key = "settings.thumbnails.description"
+default = true
+
+[[setting]]
+key = "layer"
+type = "select"
+label_key = "settings.layer.label"
+description_key = "settings.layer.description"
+default = "bottom"
+advanced = true
+options = [
+  { value = "bottom", label_key = "settings.layer.options.bottom" },
+  { value = "background", label_key = "settings.layer.options.background" },
+]
+
+[[setting]]
+key = "renderer"
+type = "select"
+label_key = "settings.renderer.label"
+description_key = "settings.renderer.description"
+default = "cpu"
+options = [
+  { value = "cpu", label_key = "settings.renderer.options.cpu" },
+  { value = "gl", label_key = "settings.renderer.options.gl" },
+  { value = "vulkan", label_key = "settings.renderer.options.vulkan" },
+]
+
+[[service]]
+id = "service"
+entry = "service.luau"
+
+[[shortcut]]
+id = "toggle"
+entry = "shortcut.luau"

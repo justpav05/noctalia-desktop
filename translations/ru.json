@@ -1,0 +1,134 @@
+{
+  "lang_code": "ru",
+  "shortcut": {
+    "label": "Рабочий стол"
+  },
+  "notify": {
+    "fatal_title": "Рабочий стол не запустился",
+    "crash_loop": "Компаньон рабочего стола постоянно падает. Посмотрите лог Noctalia и выполните: noctalia msg plugin whyoolw/desktop:service all restart",
+    "fatal": {
+      "missing-python": "Не установлен python3.",
+      "missing-gtk": "Нет Python-биндингов GTK 4. Установите python-gobject и gtk4. {detail}",
+      "missing-layer-shell": "Не установлен gtk4-layer-shell. Установите: sudo pacman -S gtk4-layer-shell",
+      "unsupported": "Композитор не поддерживает протокол layer-shell."
+    },
+    "no_terminal": "Терминал не найден. Задайте $TERMINAL или установите терминал (ghostty, kitty, foot, ...)."
+  },
+  "settings": {
+    "desktop_dir": {
+      "label": "Папка рабочего стола",
+      "description": "Папка, которая показывается на рабочем столе. Пусто — XDG_DESKTOP_DIR (~/Desktop)."
+    },
+    "extra_paths": {
+      "label": "Также показывать",
+      "description": "Дополнительные папки (их содержимое) и отдельные файлы на рабочем столе. По одному пути на запись: абсолютный, с ~/ или с переменными вроде $XDG_DOCUMENTS_DIR."
+    },
+    "monitor": {
+      "label": "Монитор",
+      "description": "Имя коннектора, например DP-1. Пусто — первый монитор."
+    },
+    "icon_size": {
+      "label": "Размер иконок"
+    },
+    "cell_width": {
+      "label": "Ширина ячейки сетки",
+      "description": "0 — подобрать по размеру иконок."
+    },
+    "cell_height": {
+      "label": "Высота ячейки сетки",
+      "description": "0 — подобрать по размеру иконок и числу строк подписи."
+    },
+    "margin": {
+      "label": "Отступ сетки"
+    },
+    "label_lines": {
+      "label": "Строк в подписи"
+    },
+    "label_style": {
+      "label": "Стиль подписей",
+      "options": {
+        "shadow": "Текст с тенью",
+        "chip": "Плашка"
+      }
+    },
+    "open_with": {
+      "label": "Открывать",
+      "options": {
+        "double": "Двойным кликом",
+        "single": "Одним кликом"
+      }
+    },
+    "show_hidden": {
+      "label": "Показывать скрытые файлы"
+    },
+    "thumbnails": {
+      "label": "Миниатюры",
+      "description": "Превью картинок, а также видео и документов, для которых файловый менеджер уже создал миниатюры."
+    },
+    "layer": {
+      "label": "Слой",
+      "description": "Нижний (Bottom) всегда над обоями; фоновый (Background) оставляет кликабельными desktop-виджеты Noctalia.",
+      "options": {
+        "bottom": "Нижний (Bottom)",
+        "background": "Фоновый (Background)"
+      }
+    },
+    "renderer": {
+      "label": "Отрисовка",
+      "description": "CPU расходует меньше всего памяти и подходит для сетки иконок. GPU загружает графический драйвер в процесс рабочего стола. При смене рабочий стол перезапускается.",
+      "options": {
+        "cpu": "CPU",
+        "gl": "GPU",
+        "vulkan": "GPU (Vulkan)"
+      }
+    }
+  },
+  "companion": {
+    "open": "Открыть",
+    "open_with": "Открыть с помощью",
+    "other_app": "Другое приложение…",
+    "launch": "Запустить",
+    "cut": "Вырезать",
+    "copy": "Копировать",
+    "paste": "Вставить",
+    "rename": "Переименовать…",
+    "trash": "Удалить в корзину",
+    "copy_path": "Копировать путь",
+    "properties": "Свойства",
+    "open_terminal": "Открыть терминал здесь",
+    "open_file_manager": "Открыть в файловом менеджере",
+    "new_folder": "Создать папку",
+    "new_document": "Создать документ",
+    "empty_file": "Пустой файл",
+    "new_folder_name": "Новая папка",
+    "new_file_name": "Новый файл",
+    "select_all": "Выделить всё",
+    "sort_by": "Упорядочить",
+    "sort_name": "По имени",
+    "sort_type": "По типу",
+    "sort_size": "По размеру",
+    "sort_modified": "По дате изменения",
+    "refresh": "Обновить",
+    "wallpaper": "Сменить обои…",
+    "settings": "Настройки рабочего стола…",
+    "items_selected": "Объектов: {n}",
+    "prop_name": "Имя",
+    "prop_type": "Тип",
+    "prop_size": "Размер",
+    "prop_contents": "Содержимое",
+    "prop_location": "Расположение",
+    "prop_modified": "Изменён",
+    "prop_target": "Цель ссылки",
+    "prop_items": "{n} объектов, {size}",
+    "prop_counting": "Подсчёт…",
+    "close": "Закрыть",
+    "rename_failed": "Не удалось переименовать",
+    "op_failed": "Ошибка файловой операции",
+    "launch_failed": "Не удалось открыть",
+    "chooser_title": "Открыть «{name}» с помощью",
+    "pin": "Закрепить",
+    "pin_cell": "На месте",
+    "pin_order": "В порядке сортировки",
+    "unpin": "Открепить"
+  }
+}
